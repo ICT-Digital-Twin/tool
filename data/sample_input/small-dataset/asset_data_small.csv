@@ -1,0 +1,19 @@
+INDEX,NAME,ROW,RACK,RACK_UNIT,MODELNO,SNMP
+1,Compute Node 01,A,A01,1,R670,ComputeNode01
+2,Compute Node 02,A,A01,2,R670,ComputeNode02
+3,Kubernetes Node 01,A,A01,3,R670,KubeNode01
+4,Kubernetes Node 02,A,A01,4,R670,KubeNode02
+5,Backup Server 01,A,A01,9,R770,BackupServer01
+6,Mon Server 01,A,A01,11,R770,MonServer01
+7,Mgmt Server 01,A,A01,13,R770,MgmtServer01
+8,Virtualisation Cluster 01,A,A01,17,R770,VirtCluster01
+9,TOR A01A,A,A01,41,C93180,TORA01A
+10,TOR A01B,A,A01,42,C93180,TORA01B
+11,SAN Controller A,B,B01,1,PowerStore Elite,SANControllerA
+12,SAN Controller B,B,B01,5,PowerStore Elite,SANControllerB
+13,Core Switch 01,B,B01,35,PowerSwitch Z-Series,CoreSwitch01
+14,Core Switch 02,B,B01,36,PowerSwitch Z-Series,CoreSwitch02
+15,SAN Switch A,B,B01,38,Brocade FC Switch,SANSwitchA
+16,SAN Switch B,B,B01,39,Brocade FC Switch,SANSwitchB
+17,TOR B01A,B,B01,41,C93180,TORB01A
+18,TOR B01B,B,B01,42,C93180,TORB01B
