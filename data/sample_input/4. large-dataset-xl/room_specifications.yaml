@@ -1,0 +1,24 @@
+room:
+  name: "DemoColo-01"
+  width: 16
+  length: 26
+  height: 4
+
+power:
+  feed_a1_capacity: 30000
+  feed_a2_capacity: 30000
+  feed_b1_capacity: 30000
+  feed_b2_capacity: 30000
+  feed_c1_capacity: 30000
+  feed_c2_capacity: 30000
+  feed_d1_capacity: 30000
+  feed_d2_capacity: 30000
+  feed_e1_capacity: 30000
+  feed_e2_capacity: 30000
+  feed_f1_capacity: 30000
+  feed_f2_capacity: 30000
+  feed_g1_capacity: 30000
+  feed_g2_capacity: 30000
+  feed_h1_capacity: 30000
+  feed_h2_capacity: 30000
+  rpdu_capacity: 14000
