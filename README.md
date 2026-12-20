@@ -34,8 +34,6 @@ power:
 For multiple feeds serving the same row, put the feed number in the row name.
 The row's total feed capacity is the sum of its feeds.  
 
-> add notes about the feed logic
-
 ```yaml
 power:
   feed_a1_capacity: 40000
@@ -60,3 +58,10 @@ A CSV file with the following columns:
 ```MODELNO  SIZE  POWERLOAD  AIRFLOW  DIRECTION  FUNCTION```
 
 This is the model detail database to provide device charactestics.
+
+####
+
+The summary table at the bottom of the asset dashboard reports total configured
+room feed capacity, total asset power load, and required cooling airflow in CFM.
+Cooling airflow is calculated from the total IT load in kW using
+`(IT Load in kW / 14.534688 * 3600) / 1.699`.

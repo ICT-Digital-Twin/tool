@@ -462,16 +462,7 @@ def build_data_figure(
                     col=2,
                 )
             rpdu_capacity = _extract_rpdu_capacity(room_layout_data)
-            if (
-                rpdu_capacity is not None
-                and any(
-                    feed_active and powerload > rpdu_capacity
-                    for feed_values, feed_active in zip(
-                        rack_feed_values, rack_feed_active
-                    )
-                    for powerload in feed_values
-                )
-            ):
+            if rpdu_capacity is not None:
                 figure.add_trace(
                     go.Scatter(
                         x=rack_x,

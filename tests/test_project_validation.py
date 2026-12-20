@@ -809,7 +809,7 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertIn("A1 capacity", trace_names)
         self.assertIn("C1 capacity", trace_names)
 
-    def test_data_figure_omits_rpdu_capacity_reference_line(self):
+    def test_data_figure_shows_rpdu_capacity_reference_line(self):
         from modules.datadisplay import build_data_figure
 
         asset_data = pd.DataFrame(
@@ -822,13 +822,15 @@ class ProjectValidationTests(unittest.TestCase):
 
         figure = build_data_figure(asset_data, room_layout_data)
 
-        self.assertEqual(len(figure.data), 3)
+        self.assertEqual(len(figure.data), 4)
         self.assertEqual(figure.data[1].name, "Feed 1 powerload")
         self.assertEqual(figure.data[1].y, (265,))
         self.assertEqual(figure.data[2].name, "Feed 2 powerload")
         self.assertEqual(figure.data[2].y, (265,))
+        self.assertEqual(figure.data[3].name, "RPDU limit")
+        self.assertEqual(list(figure.data[3].y), [14000])
 
-    def test_data_figure_redistributes_load_and_shows_exceeded_rpdu_limit(self):
+    def test_data_figure_redistributes_load_and_shows_rpdu_limit(self):
         from modules.datadisplay import build_data_figure
 
         asset_data = pd.DataFrame(
@@ -842,7 +844,8 @@ class ProjectValidationTests(unittest.TestCase):
 
         self.assertEqual(list(figure.data[0].y), [10000])
         self.assertEqual(list(figure.data[1].y), [10000])
-        self.assertNotIn("RPDU limit", [trace.name for trace in figure.data])
+        self.assertEqual(figure.data[4].name, "RPDU limit")
+        self.assertEqual(list(figure.data[4].y), [14000])
 
         figure = build_data_figure(
             asset_data,
