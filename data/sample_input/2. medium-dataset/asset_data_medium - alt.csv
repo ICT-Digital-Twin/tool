@@ -1,0 +1,54 @@
+INDEX,NAME,ROW,RACK,RACK_UNIT,MODELNO,SNMP
+1,Compute Node 01,A,A01,1,R670,ComputeNode01
+2,Compute Node 02,A,A01,2,R670,ComputeNode02
+3,Compute Node 03,A,A01,3,R670,ComputeNode03
+4,Compute Node 04,A,A01,4,R670,ComputeNode04
+5,Compute Node 05,A,A01,9,R670,ComputeNode05
+6,Compute Node 06,A,A01,10,R670,ComputeNode06
+7,Compute Node 07,A,A01,11,R670,ComputeNode07
+8,Compute Node 08,A,A01,12,R670,ComputeNode08
+9,Virtualisation Cluster 01,A,A01,14,R770,VirtCluster01
+10,Virtualisation Cluster 02,A,A01,16,R770,VirtCluster02
+11,Virtualisation Cluster 03,A,A01,18,R770,VirtCluster03
+12,TOR A01A,A,A01,41,C93180,TORA01A
+13,TOR A01B,A,A01,42,C93180,TORA01B
+14,Virtualisation Cluster 04,A,A02,1,R770,VirtCluster04
+15,Virtualisation Cluster 05,A,A02,3,R770,VirtCluster05
+16,Virtualisation Cluster 06,A,A02,5,R770,VirtCluster06
+17,Virtualisation Cluster 07,A,A02,7,R770,VirtCluster07
+18,Virtualisation Cluster 08,A,A02,9,R770,VirtCluster08
+19,Database Server 01,A,A02,11,R770,DBServer01
+20,Database Server 02,A,A02,13,R770,DBServer02
+21,Application Server 01,A,A02,15,R770,AppServer01
+22,TOR A04A,A,A02,41,C93180,TORA04A
+23,TOR A04B,A,A02,42,C93180,TORA04B
+24,AI Training Node 01,A,A03,1,XE9680,AINode01
+25,Application Server 02,A,A03,8,R770,AppServer02
+26,TOR A05A,A,A03,41,C93180,TORA05A
+27,TOR A05B,A,A03,42,C93180,TORA05B
+28,Compute Node 09,B,B01,1,R670,ComputeNode09
+29,Compute Node 10,B,B01,2,R670,ComputeNode10
+30,Compute Node 11,B,B01,3,R670,ComputeNode11
+31,Compute Node 12,B,B01,4,R670,ComputeNode12
+32,Virtualisation Cluster 09,B,B01,1,R770,VirtCluster09
+33,Virtualisation Cluster 10,B,B01,3,R770,VirtCluster10
+34,Virtualisation Cluster 11,B,B01,5,R770,VirtCluster11
+35,AI Training Node 02,B,B01,7,XE9680,AINode02
+36,TOR B02A,B,B01,41,C93180,TORB02A
+37,TOR B02B,B,B01,42,C93180,TORB02B
+38,Kubernetes Node 01,B,B02,1,R770,KubeNode01
+39,Kubernetes Node 02,B,B02,3,R770,KubeNode02
+40,Kubernetes Node 03,B,B02,5,R770,KubeNode03
+41,TOR B01A,B,B02,41,C93180,TORB01A
+42,TOR B01B,B,B02,42,C93180,TORB01B
+43,Backup Server 01,B,B03,1,R770,BackupServer01
+44,Mon Server 01,B,B03,3,R770,MonServer01
+45,Mgmt Server 01,B,B03,5,R770,MgmtServer01
+46,SAN Controller A,B,B03,7,PowerStore Elite,SANControllerA
+47,SAN Controller B,B,B03,9,PowerStore Elite,SANControllerB
+48,Core Switch 01,B,B03,35,PowerSwitch Z-Series,CoreSwitch01
+49,Core Switch 02,B,B03,36,PowerSwitch Z-Series,CoreSwitch02
+50,SAN Switch A,B,B03,38,Brocade FC Switch,SANSwitchA
+51,SAN Switch B,B,B03,39,Brocade FC Switch,SANSwitchB
+52,TOR B03A,B,B03,41,C93180,TORB03A
+53,TOR B03B,B,B03,42,C93180,TORB03B
